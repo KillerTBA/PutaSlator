@@ -1,6 +1,6 @@
 # PutaSlator
 
-> Multilingual Discord Bot with Live DAVE Voice Transcription (Faster-Whisper + DeepL), Text Auto-Translation, Edge TTS, AI Chat & Image Generation, and Economy/Profile Cards
+> Multilingual Discord Bot with Live DAVE Voice Transcription ([Faster-Whisper](https://github.com/SYSTRAN/faster-whisper) + DeepL), Text Auto-Translation, [Microsoft Edge TTS](https://github.com/rany2/edge-tts), [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) AI Chat, Perchance/Cloudflare Image Gen, and Economy/Profile Cards
 
 ![Version](https://img.shields.io/badge/version-0.1.0-blue)
 ![Node](https://img.shields.io/badge/node-%3E%3D18-green)
@@ -10,14 +10,39 @@
 
 ## Overview
 
-**PutaSlator** (`v0.1.0`) is a Node.js (`discord.js` v14) Discord bot designed to run cleanly on a lightweight CPU VPS while offloading GPU-heavy Speech-to-Text and LLM inference over HTTP/MQTT:
+**PutaSlator** (`v0.1.0`) is a Node.js ([discord.js](https://github.com/discordjs/discord.js) v14) Discord bot designed to run cleanly on a lightweight CPU VPS while offloading GPU Speech-to-Text and multi-provider LLM routing over HTTP/MQTT:
 
-- **Live Voice Transcription & Multi-Target Translation (`/listen`)** – Joins Discord voice channels with **DAVE** E2EE support (`@discordjs/voice` + `@snazzah/davey`), decodes per-user Opus audio, resamples to `16 kHz` mono WAV, transcribes via a **Faster-Whisper** worker (`stt_worker/stt_server.py`), translates via **DeepL**, and posts compact color-coded embeds with optional Mexican slang notes.
+- **Live Voice Transcription & Multi-Target Translation (`/listen`)** – Joins Discord voice channels with **DAVE** E2EE support ([`@snazzah/davey`](https://github.com/Snazzah/davey) + `@discordjs/voice`), decodes per-user Opus audio ([`opusscript`](https://github.com/abalabahaha/opusscript)), resamples to `16 kHz` mono WAV, transcribes via a [Faster-Whisper](https://github.com/SYSTRAN/faster-whisper) [FastAPI](https://github.com/fastapi/fastapi) worker (`stt_worker/stt_server.py`), translates via **DeepL**, and posts compact color-coded embeds with optional Mexican slang notes.
 - **Compact Text Auto-Translation & `/translate`** – Auto-translates non-English VC/channel text into 1-line color-coded embeds (`🇪🇸→🇺🇸` / `🇺🇸→🇪🇸`), stripping custom Discord emojis so `:emoji:` names never leak into or corrupt translations.
-- **Voice TTS & Music Mixing** – Speaks text messages aloud via **Microsoft Edge TTS** (`es-MX-DaliaNeural` default + `/voice` and `/myvoice` overrides) mixed over YouTube audio (`pcmMixer.js`).
-- **AI Chat, Live Web Search & Reactive Commands** – Mention `@PutaSlator`, reply to her, or DM her for persona-driven chat via **FreeLLMAPI** (OpenAI-compatible `/v1`), live **Tavily** web search, per-user memory (`/memory`), Discord Application Emojis (`appEmojis.js`), and natural-language command execution (`@PutaSlator claim my daily`, `check my balance`, `flip a coin`, etc.).
+- **Voice TTS & Music Mixing** – Speaks text messages aloud via [Microsoft Edge TTS](https://github.com/rany2/edge-tts) (`es-MX-DaliaNeural` default + `/voice` and `/myvoice` overrides) mixed over YouTube audio ([`yt-dlp`](https://github.com/yt-dlp/yt-dlp) + `pcmMixer.js`).
+- **AI Chat, Live Web Search & Reactive Commands** – Mention `@PutaSlator`, reply to her, or DM her for persona-driven chat routed through [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi), live **Tavily** web search, per-user memory (`/memory`), Discord Application Emojis (`appEmojis.js`), and natural-language command execution (`@PutaSlator claim my daily`, `check my balance`, `flip a coin`, etc.).
 - **AI Image Generation (`@PutaSlator create <prompt>`)** – Generates `768x768` images via **Perchance** MQTT bridge (`sir-image-full`) with automatic **Cloudflare Workers AI** FLUX fallback (`@cf/black-forest-labs/flux-1-schnell`).
-- **Profiles, Dailies, Prestige & Slots** – Canvas/Puppeteer rendered `/profile`, `/leaderboard`, `/degenerado` prestige cards, `/daily` streaks, `/slots` animated GIF/emoji machine, and Name Plate `/shop`.
+- **Profiles, Dailies, Prestige & Slots** – Rendered `/profile`, `/leaderboard`, and `/degenerado` prestige cards ([`sharp`](https://github.com/lovell/sharp) + [`Puppeteer`](https://github.com/puppeteer/puppeteer)), `/daily` streaks, `/slots` animated machine, and Name Plate `/shop`.
+
+---
+
+## Discord Setup & Inviting the Bot
+
+1. **Create an Application:** Go to the [Discord Developer Portal](https://discord.com/developers/applications) → **New Application**.
+2. **Configure the Bot Token & Intents:**
+   - Open **Bot** → **Reset Token** and copy it into `DISCORD_TOKEN` in `.env`.
+   - Scroll to **Privileged Gateway Intents** and enable **Message Content Intent** (required for reading chat messages, auto-translation, TTS, `@PutaSlator` mentions, and DMs).
+3. **Copy IDs:**
+   - Copy your **Application ID** from **General Information** → set `CLIENT_ID` in `.env`.
+   - Enable Developer Mode in Discord (**User Settings → Advanced → Developer Mode**), right-click your server → **Copy Server ID** (`GUILD_IDS`), and right-click your profile → **Copy User ID** (`OWNER_ID`).
+4. **Generate the Invite Link:**
+   - Go to **OAuth2 → URL Generator**.
+   - Under **Scopes**, check **`bot`** and **`applications.commands`**.
+   - Under **Bot Permissions**, select:
+     - **Voice:** `Connect`, `Speak`, `Use Voice Activity`
+     - **Text:** `View Channels`, `Send Messages`, `Send Messages in Threads`, `Embed Links`, `Attach Files`, `Read Message History`, `Use External Emojis`
+     - **Moderation (if using mod commands):** `Manage Messages`, `Moderate Members`, `Kick Members`, `Ban Members`
+   - Open the generated URL in your browser (template format):
+     ```text
+     https://discord.com/oauth2/authorize?client_id=YOUR_CLIENT_ID&permissions=1099780066310&scope=bot%20applications.commands
+     ```
+   - Pick your server and click **Authorize**.
+5. *(Optional)* Upload custom bot emotes in **Developer Portal → App → Emojis** (up to 2,000); PutaSlator caches and resolves them automatically on boot.
 
 ---
 
@@ -27,7 +52,7 @@ Discord enforces **DAVE** (Discord Audio & Video End-to-End Encryption) on voice
 
 ```text
 Discord Voice (DAVE E2EE + Opus)
-  └─> @discordjs/voice + @snazzah/davey (decrypts DAVE voice frames)
+  └─> @discordjs/voice + davey (decrypts DAVE voice frames)
         └─> opusscript (48 kHz stereo PCM) -> pure-JS 16 kHz mono WAV
               └─> HTTP POST -> stt_worker/stt_server.py (Faster-Whisper on GPU/host)
                     └─> DeepL API (+ 2-utterance context + Mexican slang notes)
@@ -36,7 +61,7 @@ Discord Voice (DAVE E2EE + Opus)
 
 ### Setting Up the Whisper STT Worker (`stt_worker/`)
 
-The included [`stt_worker/stt_server.py`](./stt_worker/stt_server.py) wraps **Faster-Whisper** (`large-v3-turbo`, `int8`) in a **FastAPI** server with VAD filtering and anti-hallucination guards (`"gracias"`, `"thank you"`, silence priors).
+The included [`stt_worker/stt_server.py`](./stt_worker/stt_server.py) wraps [Faster-Whisper](https://github.com/SYSTRAN/faster-whisper) (`large-v3-turbo`, `int8`) in a [FastAPI](https://github.com/fastapi/fastapi) server with Silero VAD filtering and anti-hallucination guards (`"gracias"`, `"thank you"`, silence priors).
 
 1. **Install Python dependencies** (on your GPU machine or local host with Python 3.10–3.12 & CUDA):
    ```bash
@@ -149,7 +174,7 @@ PutaSlator/
    npm install
    pip install -r requirements-edge-tts.txt
    ```
-   *(Also ensure `ffmpeg` and `yt-dlp` are installed if using music playback.)*
+   *(Also ensure `ffmpeg` and `yt-dlp` are available if using music playback.)*
 
 2. **Configure `.env`:**
    ```bash
@@ -162,6 +187,23 @@ PutaSlator/
    npm run deploy
    npm start
    ```
+
+---
+
+## Credits & Open-Source Projects Used
+
+| Project | Role in PutaSlator |
+|---------|--------------------|
+| [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi) | Unified OpenAI-compatible AI router with multi-provider failover |
+| [edge-tts](https://github.com/rany2/edge-tts) | Microsoft Edge Read Aloud neural Text-to-Speech |
+| [Faster-Whisper](https://github.com/SYSTRAN/faster-whisper) | CTranslate2-accelerated Whisper Speech-to-Text (`stt_worker`) |
+| [davey](https://github.com/Snazzah/davey) | Discord DAVE (E2EE) voice frame encryption & decryption |
+| [discord.js](https://github.com/discordjs/discord.js) | Discord API & `@discordjs/voice` gateway wrapper |
+| [opusscript](https://github.com/abalabahaha/opusscript) | Opus audio decoder/encoder for voice streams |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | YouTube audio extraction for `/music` |
+| [FastAPI](https://github.com/fastapi/fastapi) | HTTP server for the Faster-Whisper STT worker |
+| [sharp](https://github.com/lovell/sharp) & [Puppeteer](https://github.com/puppeteer/puppeteer) | Profile, leaderboard, shop, and nameplate card rendering |
+| DeepL, Tavily, Perchance & Cloudflare Workers AI | Text/voice translation, web search, and image generation APIs |
 
 ## License
 
