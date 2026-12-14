@@ -1,0 +1,394 @@
+{
+    "title": "Mexican Spanish Slang Dictionary",
+    "description": "A comprehensive dictionary of Mexican Spanish slang, text speak, and informal language used in Discord chat. Used for grounding PutaSlator's translation and teachme features.",
+    "categories": {
+        "common_expressions": [
+            {
+                "slang": "wey",
+                "aliases": [
+                    "we",
+                    "güey",
+                    "guey"
+                ],
+                "meaning": "dude",
+                "usage": "Casual address for a friend",
+                "example": "¿Qué onda, wey?"
+            },
+            {
+                "slang": "neta",
+                "aliases": [
+                    "la neta"
+                ],
+                "meaning": "really/truth",
+                "usage": "To confirm something or express disbelief",
+                "example": "¿Neta? No mames."
+            },
+            {
+                "slang": "chido",
+                "aliases": [
+                    "chida",
+                    "chidas",
+                    "chidos"
+                ],
+                "meaning": "cool",
+                "usage": "Something positive or awesome",
+                "example": "Está bien chido."
+            },
+            {
+                "slang": "chale",
+                "meaning": "damn/bummer",
+                "usage": "Expressing disappointment",
+                "example": "¡Chale, no hay feria!"
+            },
+            {
+                "slang": "nel",
+                "meaning": "no/nope",
+                "usage": "Casual way to say no",
+                "example": "Nel pastel."
+            },
+            {
+                "slang": "simón",
+                "aliases": [
+                    "simon"
+                ],
+                "meaning": "yes/yeah",
+                "usage": "Casual affirmation",
+                "example": "¿Vas a ir? Simón."
+            },
+            {
+                "slang": "que onda",
+                "aliases": [
+                    "qué onda",
+                    "q onda"
+                ],
+                "meaning": "what's up",
+                "usage": "Greeting",
+                "example": "¿Qué onda, compa?"
+            },
+            {
+                "slang": "que pedo",
+                "aliases": [
+                    "qué pedo"
+                ],
+                "meaning": "what's up/what the hell",
+                "usage": "Greeting or expressing confusion",
+                "example": "¿Qué pedo con eso?"
+            },
+            {
+                "slang": "órale",
+                "aliases": [
+                    "orale"
+                ],
+                "meaning": "alright/wow",
+                "usage": "Agreement or surprise",
+                "example": "¡Órale, qué chido!"
+            },
+            {
+                "slang": "ándale",
+                "meaning": "hurry up/come on",
+                "usage": "Urging someone",
+                "example": "¡Ándale, vamos!"
+            }
+        ],
+        "intensifiers_and_swears": [
+            {
+                "slang": "no mames",
+                "aliases": [
+                    "no manches",
+                    "nmms"
+                ],
+                "meaning": "no way/damn",
+                "usage": "Surprise or disbelief (vulgar)",
+                "example": "¡No mames, wey!"
+            },
+            {
+                "slang": "a huevo",
+                "aliases": [
+                    "ahuevo"
+                ],
+                "meaning": "hell yeah",
+                "usage": "Strong agreement",
+                "example": "¿Vamos? ¡A huevo!"
+            },
+            {
+                "slang": "chingón",
+                "aliases": [
+                    "chingona"
+                ],
+                "meaning": "awesome/badass",
+                "usage": "High praise",
+                "example": "Estás bien chingón."
+            },
+            {
+                "slang": "pendejo",
+                "aliases": [
+                    "pendeja",
+                    "pendejos"
+                ],
+                "meaning": "idiot",
+                "usage": "Insult (can be playful among friends)",
+                "example": "No seas pendejo."
+            },
+            {
+                "slang": "pinche",
+                "meaning": "damn/freaking",
+                "usage": "Intensifier (vulgar)",
+                "example": "Pinche tráfico."
+            },
+            {
+                "slang": "verga",
+                "meaning": "damn/dick",
+                "usage": "Exclamation or insult",
+                "example": "¡A la verga!"
+            },
+            {
+                "slang": "alv",
+                "meaning": "a la verga (damn)",
+                "usage": "Text abbreviation for surprise",
+                "example": "ALV qué pasó"
+            },
+            {
+                "slang": "chingado",
+                "meaning": "damn/screwed",
+                "usage": "Frustration",
+                "example": "Estoy bien chingado."
+            },
+            {
+                "slang": "chingar",
+                "meaning": "to mess with",
+                "usage": "Verb for bothering",
+                "example": "No me estés chingando."
+            }
+        ],
+        "people_and_social": [
+            {
+                "slang": "mija",
+                "aliases": [
+                    "mijo"
+                ],
+                "meaning": "my daughter/son (sweetie)",
+                "usage": "Term of endearment",
+                "example": "Ven acá, mija."
+            },
+            {
+                "slang": "fresa",
+                "meaning": "snob/preppy",
+                "usage": "Describing someone snobbish",
+                "example": "Esa morra es bien fresa."
+            },
+            {
+                "slang": "naco",
+                "meaning": "trashy/tacky",
+                "usage": "Describing someone uncultured",
+                "example": "No seas naco."
+            },
+            {
+                "slang": "cuate",
+                "meaning": "buddy/friend",
+                "usage": "Informal word for friend",
+                "example": "Es mi cuate."
+            },
+            {
+                "slang": "morro",
+                "aliases": [
+                    "morra",
+                    "morros"
+                ],
+                "meaning": "kid/boy/girl",
+                "usage": "Young person",
+                "example": "Ese morro está loco."
+            }
+        ],
+        "actions_and_states": [
+            {
+                "slang": "arre",
+                "meaning": "let's go",
+                "usage": "Agreement to do something",
+                "example": "¿Vamos? ¡Arre!"
+            },
+            {
+                "slang": "jalo",
+                "meaning": "I'm in/let's do it",
+                "usage": "Joining in",
+                "example": "¿Al cine? Jalo."
+            },
+            {
+                "slang": "que rollo",
+                "aliases": [
+                    "que pex"
+                ],
+                "meaning": "what's happening",
+                "usage": "Informal greeting",
+                "example": "¿Qué rollo, carnal?"
+            },
+            {
+                "slang": "aguas",
+                "meaning": "watch out",
+                "usage": "Warning",
+                "example": "¡Aguas con el carro!"
+            },
+            {
+                "slang": "chamba",
+                "meaning": "work/job",
+                "usage": "Informal word for work",
+                "example": "Tengo mucha chamba."
+            },
+            {
+                "slang": "cotorrear",
+                "meaning": "to chat/hang out",
+                "usage": "Socializing",
+                "example": "Vamos a cotorrear."
+            },
+            {
+                "slang": "echar relajo",
+                "meaning": "to joke around",
+                "usage": "Having fun",
+                "example": "Estamos echando relajo."
+            },
+            {
+                "slang": "equis",
+                "aliases": [
+                    "x"
+                ],
+                "meaning": "whatever/meh",
+                "usage": "Indifference",
+                "example": "Me vale equis."
+            }
+        ],
+        "money": [
+            {
+                "slang": "feria",
+                "meaning": "money",
+                "usage": "Informal word for cash",
+                "example": "¿Tienes feria?"
+            },
+            {
+                "slang": "lana",
+                "meaning": "money",
+                "usage": "Another word for cash",
+                "example": "No tengo lana."
+            },
+            {
+                "slang": "varo",
+                "meaning": "money",
+                "usage": "Yet another word for cash",
+                "example": "Préstame un varo."
+            }
+        ],
+        "text_speak": [
+            {
+                "slang": "pa",
+                "meaning": "para (for)",
+                "usage": "Abbreviation",
+                "example": "Pa qué?"
+            },
+            {
+                "slang": "pos",
+                "aliases": [
+                    "ps"
+                ],
+                "meaning": "pues (well)",
+                "usage": "Filler word",
+                "example": "Pos sí."
+            },
+            {
+                "slang": "ntp",
+                "meaning": "no te preocupes (don't worry)",
+                "usage": "Reassurance",
+                "example": "NTP, yo lo hago."
+            },
+            {
+                "slang": "tkm",
+                "meaning": "te quiero mucho (love you)",
+                "usage": "Affection",
+                "example": "TKM amiga"
+            },
+            {
+                "slang": "xq",
+                "meaning": "porque (because)",
+                "usage": "Abbreviation",
+                "example": "XQ? No entiendo."
+            },
+            {
+                "slang": "xfa",
+                "meaning": "por favor (please)",
+                "usage": "Abbreviation",
+                "example": "Ayúdame xfa"
+            },
+            {
+                "slang": "bn",
+                "meaning": "bien (good)",
+                "usage": "Abbreviation",
+                "example": "Todo bn"
+            },
+            {
+                "slang": "tb",
+                "aliases": [
+                    "tmb"
+                ],
+                "meaning": "también (also)",
+                "usage": "Abbreviation",
+                "example": "Yo tb quiero."
+            },
+            {
+                "slang": "jajaja",
+                "aliases": [
+                    "jaja",
+                    "jajajaja"
+                ],
+                "meaning": "hahaha",
+                "usage": "Laughing",
+                "example": "Jajaja qué chistoso"
+            },
+            {
+                "slang": "oki",
+                "meaning": "okay",
+                "usage": "Casual ok",
+                "example": "Oki, nos vemos."
+            },
+            {
+                "slang": "va",
+                "aliases": [
+                    "vale"
+                ],
+                "meaning": "okay/alright",
+                "usage": "Agreement",
+                "example": "Va, chin, pues."
+            },
+            {
+                "slang": "aqi",
+                "aliases": [
+                    "aki"
+                ],
+                "meaning": "aquí (here)",
+                "usage": "Misspelling/shorthand",
+                "example": "Estoy aqi"
+            },
+            {
+                "slang": "xd",
+                "meaning": "lol",
+                "usage": "Laughing face",
+                "example": "xd qué oso"
+            },
+            {
+                "slang": "q",
+                "aliases": [
+                    "k",
+                    "khe"
+                ],
+                "meaning": "que (what/that)",
+                "usage": "Text shorthand",
+                "example": "Q onda?"
+            },
+            {
+                "slang": "padre",
+                "aliases": [
+                    "que padre"
+                ],
+                "meaning": "cool (adjective)",
+                "usage": "Describing something great",
+                "example": "¡Qué padre!"
+            }
+        ]
+    }
+}

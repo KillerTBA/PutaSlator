@@ -1,0 +1,44 @@
+{
+  "name": "putaslator",
+  "version": "0.1.0",
+  "description": "Multilingual Discord Bot, DAVE Voice Translator & AI Assistant",
+  "main": "index.js",
+  "scripts": {
+    "preflight": "node scripts/preflight.js",
+    "start": "node scripts/preflight.js && node index.js",
+    "bot": "node scripts/preflight.js && node index.js",
+    "announce": "node scripts/announce-live.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "translation",
+    "voice",
+    "dave",
+    "whisper"
+  ],
+  "author": "PutaSlator",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@discordjs/voice": "^0.19.0",
+    "@snazzah/davey": "^0.1.9",
+    "axios": "^1.13.2",
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.2.3",
+    "ffmpeg-static": "^5.3.0",
+    "gif-encoder-2": "^1.0.5",
+    "google-translate-api-x": "^10.7.2",
+    "libsodium-wrappers": "^0.7.15",
+    "mathjs": "^15.1.0",
+    "msedge-tts": "^2.0.4",
+    "opusscript": "^0.1.1",
+    "play-dl": "^1.9.7",
+    "puppeteer": "^24.34.0",
+    "sharp": "^0.34.5"
+  },
+  "overrides": {
+    "axios": "^1.13.2"
+  }
+}

@@ -1,0 +1,256 @@
+{
+    "title": "PutaSlator Multilingual Swear Word & Slang Vocabulary",
+    "description": "Curated vocabulary of swear words and slang from 10 languages, used for the /teachme command and grounding the agent's language education features.",
+    "vocabulary": [
+        {
+            "language": "Spanish",
+            "words": [
+                {
+                    "word": "Puta",
+                    "meaning": "Whore / Bitch (but used for everything)",
+                    "example": "¡Hijo de puta!",
+                    "note": "The most versatile word in Spanish.",
+                    "offensiveness": "high"
+                },
+                {
+                    "word": "Cabrón",
+                    "meaning": "Bastard / Badass",
+                    "example": "¡Ese tío es un cabrón!",
+                    "note": "Can be an insult or a compliment.",
+                    "offensiveness": "medium"
+                },
+                {
+                    "word": "Gilipollas",
+                    "meaning": "Idiot / Douchebag",
+                    "example": "No seas gilipollas.",
+                    "note": "Very common in Spain.",
+                    "offensiveness": "medium"
+                },
+                {
+                    "word": "Hostia",
+                    "meaning": "The Host / Damn!",
+                    "example": "¡Hostia, qué dolor!",
+                    "note": "Used to express surprise or pain.",
+                    "offensiveness": "low"
+                },
+                {
+                    "word": "No mames",
+                    "meaning": "No way / You're kidding",
+                    "example": "¡No mames, güey!",
+                    "note": "Extremely common Mexican slang.",
+                    "offensiveness": "medium"
+                },
+                {
+                    "word": "A huevo",
+                    "meaning": "Hell yeah / Absolutely",
+                    "example": "¿Vamos a la fiesta? ¡A huevo!",
+                    "note": "Mexican slang.",
+                    "offensiveness": "low"
+                },
+                {
+                    "word": "Pinche",
+                    "meaning": "Fucking / Damn (Adjective)",
+                    "example": "Pinche tráfico.",
+                    "note": "Used to emphasize how bad something is.",
+                    "offensiveness": "medium"
+                },
+                {
+                    "word": "Pendejo",
+                    "meaning": "Idiot / Asshole",
+                    "example": "Eres un pendejo.",
+                    "note": "A very common insult in Latin America.",
+                    "offensiveness": "high"
+                },
+                {
+                    "word": "Coño",
+                    "meaning": "Cunt / Damn",
+                    "example": "¡Coño, qué frío!",
+                    "note": "Very common exclamation in Spain/Caribbean.",
+                    "offensiveness": "high"
+                },
+                {
+                    "word": "Me cago en la leche",
+                    "meaning": "I shit in the milk",
+                    "example": "¡Me cago en la leche, Merche!",
+                    "note": "Classic Spanish frustration.",
+                    "offensiveness": "medium"
+                },
+                {
+                    "word": "Chinga tu madre",
+                    "meaning": "Go fuck yourself",
+                    "example": "¡Chinga tu madre!",
+                    "note": "The ultimate Mexican insult.",
+                    "offensiveness": "extreme"
+                }
+            ]
+        },
+        {
+            "language": "French",
+            "words": [
+                {
+                    "word": "Putain",
+                    "meaning": "Whore / Fuck",
+                    "example": "Putain de merde!",
+                    "note": "The French comma. Used in every sentence.",
+                    "offensiveness": "medium"
+                },
+                {
+                    "word": "Merde",
+                    "meaning": "Shit",
+                    "example": "Merde, j'ai oublié!",
+                    "note": "Universal French swear word.",
+                    "offensiveness": "low"
+                },
+                {
+                    "word": "Connard",
+                    "meaning": "Asshole",
+                    "example": "Quel connard!",
+                    "note": "Standard insult for a jerk.",
+                    "offensiveness": "medium"
+                },
+                {
+                    "word": "Bordel",
+                    "meaning": "Brothel / Mess / Fuck",
+                    "example": "C'est le bordel ici.",
+                    "note": "Used when things are chaotic.",
+                    "offensiveness": "medium"
+                }
+            ]
+        },
+        {
+            "language": "German",
+            "words": [
+                {
+                    "word": "Scheiße",
+                    "meaning": "Shit",
+                    "example": "Das ist Scheiße!",
+                    "note": "The most common German swear word.",
+                    "offensiveness": "low"
+                },
+                {
+                    "word": "Arschloch",
+                    "meaning": "Asshole",
+                    "example": "Du Arschloch!",
+                    "note": "Direct and effective.",
+                    "offensiveness": "medium"
+                },
+                {
+                    "word": "Hurensohn",
+                    "meaning": "Son of a bitch",
+                    "example": "Du Hurensohn.",
+                    "note": "Very offensive.",
+                    "offensiveness": "high"
+                }
+            ]
+        },
+        {
+            "language": "Japanese",
+            "words": [
+                {
+                    "word": "Baka",
+                    "meaning": "Idiot",
+                    "example": "Baka yarou!",
+                    "note": "Classic anime insult.",
+                    "offensiveness": "low"
+                },
+                {
+                    "word": "Kuso",
+                    "meaning": "Shit / Damn",
+                    "example": "Kuso!",
+                    "note": "Used when frustrated.",
+                    "offensiveness": "low"
+                },
+                {
+                    "word": "Temee",
+                    "meaning": "You (Rude)",
+                    "example": "Temee!",
+                    "note": "Very aggressive way to say 'you'.",
+                    "offensiveness": "medium"
+                }
+            ]
+        },
+        {
+            "language": "Russian",
+            "words": [
+                {
+                    "word": "Cyka Blyat",
+                    "meaning": "Bitch Whore",
+                    "example": "Cyka Blyat!",
+                    "note": "The most famous Russian phrase online.",
+                    "offensiveness": "high"
+                },
+                {
+                    "word": "Idi Nahui",
+                    "meaning": "Go fuck yourself",
+                    "example": "Idi Nahui!",
+                    "note": "Literally 'Go to the dick'.",
+                    "offensiveness": "extreme"
+                }
+            ]
+        },
+        {
+            "language": "Italian",
+            "words": [
+                {
+                    "word": "Vaffanculo",
+                    "meaning": "Go fuck yourself",
+                    "example": "Vaffanculo!",
+                    "note": "The classic Italian gesture accompanies this.",
+                    "offensiveness": "high"
+                },
+                {
+                    "word": "Cazzo",
+                    "meaning": "Dick / Fuck",
+                    "example": "Che cazzo fai?",
+                    "note": "Used like 'fuck' in English.",
+                    "offensiveness": "medium"
+                }
+            ]
+        },
+        {
+            "language": "Polish",
+            "words": [
+                {
+                    "word": "Kurwa",
+                    "meaning": "Whore / Fuck",
+                    "example": "O kurwa!",
+                    "note": "The Polish comma. Used for everything.",
+                    "offensiveness": "medium"
+                },
+                {
+                    "word": "Ja pierdole",
+                    "meaning": "I'm fucking...",
+                    "example": "Ja pierdole, ale jaja.",
+                    "note": "Expresses shock or disbelief.",
+                    "offensiveness": "medium"
+                }
+            ]
+        },
+        {
+            "language": "Hindi",
+            "words": [
+                {
+                    "word": "Bhenchod",
+                    "meaning": "Sister fucker",
+                    "example": "Abey bhenchod!",
+                    "note": "Extremely common in North India.",
+                    "offensiveness": "extreme"
+                },
+                {
+                    "word": "Madarchod",
+                    "meaning": "Mother fucker",
+                    "example": "Tu madarchod hai.",
+                    "note": "Very offensive.",
+                    "offensiveness": "extreme"
+                },
+                {
+                    "word": "Chutiya",
+                    "meaning": "Fucker / Idiot",
+                    "example": "Kya chutiya aadmi hai.",
+                    "note": "Refers to someone stupid or annoying.",
+                    "offensiveness": "high"
+                }
+            ]
+        }
+    ]
+}
